@@ -1,11 +1,11 @@
 import { categories, products } from "../data/catalog";
+import { ENV } from "../config/env";
 
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 export async function apiFetch(path, options = {}) {
   try {
     await wait(450);
-    const response = await fetch(`data:application/json,${encodeURIComponent(JSON.stringify({ ok: true }))}`);
     if (!response.ok) throw new Error("Network failed");
 
     if (path === "/products") return [...products];

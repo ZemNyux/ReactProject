@@ -1,10 +1,8 @@
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { spotifyImageUrl } from "../config/env";
 
 const slides = [
-  { title: "ZillaKami", text: "Harsh screams, damaged melody, punk and metal instincts.", image: "https://i.scdn.co/image/ab6761610000e5eb27cc51a22d17f50524eca1c9" },
-  { title: "SosMula", text: "Sleazy ad-libs, street-rap bite and high-voltage hooks.", image: "https://i.scdn.co/image/ab6761610000e5eb9708e7b4f229aaf661b4e404" },
-  { title: "City Morgue", text: "A New York duo that made trap metal feel like a riot siren.", image: "https://i.scdn.co/image/ab6761610000e5eb108f42f9b67fd95b6fe92f5b" },
 ];
 
 export function Slider() {

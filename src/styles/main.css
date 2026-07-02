@@ -14,7 +14,6 @@ nav { display: flex; gap: .8rem; flex-wrap: wrap; }
 nav a { color: #ddd; text-decoration: none; font-weight: 800; }
 nav a.active { color: #ff2a2a; }
 .jwt { color: #9f9690; font-size: .8rem; }
-.hero { min-height: 86vh; display: flex; align-items: center; padding: 6rem 8vw; background: linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.3)), url("https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1800&q=80") center/cover; overflow: hidden; }
 .hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, transparent, transparent 8px, rgba(255,0,0,.08) 9px); animation: scan 1.8s infinite linear; }
 .hero-content { position: relative; z-index: 1; max-width: 760px; }
 .eyebrow, .tag { color: #ff2a2a; text-transform: uppercase; font-weight: 800; }
