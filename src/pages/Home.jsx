@@ -50,5 +50,6 @@ export function Home() {
       </section>
       <InfoDialog open={open} onClose={() => setOpen(false)} />
     </>
+
   );
 }
