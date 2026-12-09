@@ -5,7 +5,6 @@ import { InfoDialog } from "../components/InfoDialog";
 import { Slider } from "../components/Slider";
 import { TrackList } from "../components/TrackList";
 import { DangerQuote } from "../components/DangerQuote";
-import { ENV } from "../config/env";
 
 export function Home() {
   const [open, setOpen] = useState(false);
@@ -13,6 +12,7 @@ export function Home() {
 
   return (
     <>
+      <section className="hero">
         <div className="hero-content">
           <p className="eyebrow">New York trap metal archive</p>
           <h1>CITY MORGUE</h1>

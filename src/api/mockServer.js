@@ -1,5 +1,4 @@
 import { categories, products } from "../data/catalog";
-import { ENV } from "../config/env";
 
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 

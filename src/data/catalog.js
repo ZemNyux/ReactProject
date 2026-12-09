@@ -1,5 +1,4 @@
-import { Category, Product, TrackProduct, WearProduct } from "../models/storeModels";
-import { spotifyImageUrl, spotifyTrackUrl } from "../config/env";
+import { Category, Product, WearProduct } from "../models/storeModels";
 
 export const categories = [
   new Category("music", "Music", "Albums, posters and playable track cards"),
